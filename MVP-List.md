@@ -39,7 +39,7 @@
 
 ## 8. Production ReadME (02/18/20 .5 days)
 
-# **Bonus** will not be a part of FSP turn in
+# Bonus!! Will NOT be a part of FSP turn in!
 
 ## 9. Badges (02/18/20 2 days)
    - users can gain unique badges based on their check-ins
