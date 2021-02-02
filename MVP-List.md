@@ -28,23 +28,24 @@
    - Users can cheers and comment on reviews
 
 ## 6. User profile (02/16/20 1 day)
-   - user profile displays total and unique check-ins
-   - profile has background, profile photo, and username displayed
-   - displays personal reviews and links to wish list, and events
+   - User profile displays total and unique check-ins
+   - Profile has background, profile photo, and username displayed
+   - Displays personal reviews and links to wish list, and events
 
 ## 7. Friendships (02/17/20 .5 days)
-   - users can friend other users
-   - refactor homepage feed to display only followed users, and have global feed on its own
+   - Users can friend other users
+   - Refactor homepage feed to display only followed users, and have global feed on its own
      page
-   - display friend count on user profile
+   - Refactor reviews so that only user's friends can comment or cheers
+   - Display friend count on user profile
 
 ## 8. Production ReadME (02/18/20 .5 days)
 
 # Bonus!! Will NOT be a part of FSP turn in!
 
 ## 9. Badges (02/18/20 2 days)
-   - users can gain unique badges based on their check-ins
-   - logged in users have access to an all badges page
-   - a users badges are displayed on their profile
+   - Users can gain unique badges based on their check-ins
+   - Logged in users have access to an all badges page
+   - A users badges are displayed on their profile
 
 
