@@ -31,7 +31,7 @@
    - User profile displays total and unique check-ins
    - Profile has background, profile photo, and username displayed
    - Displays personal reviews and links to wish list, and events
-   - User's can have many friends
+   - User's can friend other users, can add drinks to wish list, cheers and comment on friends reviews
 
 ## 7. Production ReadME (02/18/20 .5 days)
 
