@@ -11,7 +11,7 @@
 
 ## 3. Drinks CRUD (02/10/20 3 days)
    - User’s can search for drinks and choose from a selection
-   - User’s can open a page about a specific drink/brewery/bar
+   - User’s can open a page about a specific drink
    - Page has specific information on the drink (ABV, ratings, description)
    - Page will also recommend beers of the same type , and display user activity for that
      beverage
