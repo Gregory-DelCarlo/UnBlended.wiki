@@ -21,7 +21,7 @@
      for logged in users.
    - Links to user profile, nearby events, and top rated
 
-## 5. Check-ins/reviews (02/15/20 1.5 days)
+## 5. reviews (02/15/20 1.5 days)
    - Drinks, bars, and breweries can be reviewed with 
       - Text, rating, flavor profile and photo
    - Users can check in as drinking a beverage (at a optional location)
