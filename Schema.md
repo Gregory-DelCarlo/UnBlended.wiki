@@ -21,9 +21,10 @@
 | `ABV`           | string        | not null              |
 | `proof`         | integer       | not null              |
 | `description`   | string        |                       |
-| `distillery_id` | string        | not null, foreign key |
+| `distillery`    | string        | not null              |
 
-- drinks will have many photos held by active storage
+- Drinks will have many photos held by active storage
+- Drinks will have many reviews
 ---
 `Reviews`
 ---
@@ -36,6 +37,7 @@
 | `whiskey_id`    | integer       | not null, foreign key        |
 | `user_id`       | integer       | not null, foreign key        |
 
+- Reviews will have many comments and cheers
 ---
 `Comments`
 ---
@@ -55,7 +57,7 @@
 | `name`          | integer       | not null              |
 | `user_id`       | integer       | not null, foreign key |
 
-- User lists need to be unique so we need to add an index on [user_id, name]
+- User lists need to be unique so we need to add a unique index on [name, user_id]
 ---
 
 # Join Tables
@@ -87,4 +89,6 @@
 | `id`            | integer       | not null, primary key |
 | `drink_id`      | integer       | not null, foreign key |
 | `list_id`       | integer       | not null, foreign key |
+
 - Users can add whiskeys to their lists so this table joins whiskeys to a list
+- A drink can only be added to each list once so we need a unique index on [drink_id, list_id]
