@@ -25,6 +25,7 @@
    - Drinks, bars, and breweries can be reviewed with 
       - Text, rating, flavor profile and photo
    - Users can check in as drinking a beverage (at a optional location)
+   - Users can cheers and comment on reviews
 
 ## 6. User profile (02/16/20 1 day)
    - user profile displays total and unique check-ins
