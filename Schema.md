@@ -55,7 +55,7 @@
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
-| `name`          | integer       | not null              |
+| `name`          | string        | not null              |
 | `user_id`       | integer       | not null, foreign key |
 
 - User lists need to be unique so we need to add a unique index on [name, user_id]
