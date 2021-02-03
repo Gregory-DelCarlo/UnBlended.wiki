@@ -22,9 +22,9 @@
             type: "Rye",
             ABV: 45,
             proof: 90,
-            description: "Kentucky- Enters with soft mouthfeel. Mild tobacco and some cherry notes hit first. Mid-palate the rye becomes 
-                          buttery smooth and well rounded between the sweet and spicy characteristics. This is an incredible sipper straight or 
-                          on the rocks or mixed in a Manhattan.",
+            description: "Kentucky- Enters with soft mouthfeel. Mild tobacco and some cherry notes hit first. 
+                          Mid-palate the rye becomes buttery smooth and well rounded between the sweet and spicy
+                          characteristics. This is an incredible sipper straight or on the rocks or mixed in a Manhattan.",
             distillery: "Bulleit",
             reviewIds: [1, 7, 4]
          }
