@@ -80,9 +80,20 @@
       }
    },
    ui: {
+      loading: true/false,
+      modal: true/false,
+      drinksFiltered: true/false,
+      reviewsFiltered: true/false
    },
    session: {
+      currentUser: 1,
+      sessionToken: "ABFUH84EHFIH324"
    },
    errors: {
+      login: ["username/password combination is incorrect"],
+      signUp: ["username/password can't be blank"]
+      reviewForm: ["body can't be blank", "rating must be higher than 0.0", "please specify a pour"],
+      commentForm: ["body can't be blank"],
+      listForm: ["List name can't be blank"]
    }
 }`
