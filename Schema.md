@@ -32,6 +32,7 @@
 |-----------------|---------------|------------------------------|
 | `id`            | integer       | not null, primary key        |
 | `rating`        | float         | not null                     |
+| `body`          | text          | not null                     |
 | `pour`          | string        | not null, only certain types |
 | `location`      | string        |                              |
 | `whiskey_id`    | integer       | not null, foreign key        |
