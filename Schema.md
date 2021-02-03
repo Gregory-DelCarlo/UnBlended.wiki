@@ -18,7 +18,7 @@
 | `id`            | integer       | not null, primary key |
 | `name`          | string        | not null, unique      |
 | `type`          | string        | not null              |
-| `ABV`           | string        | not null              |
+| `ABV`           | float         | not null              |
 | `proof`         | integer       | not null              |
 | `description`   | string        |                       |
 | `distillery`    | string        | not null              |
