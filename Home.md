@@ -1,4 +1,4 @@
-Welcome to the UnUnTapped-FullStack-Project wiki!
+Welcome to UnBlended!
 ---
 ## Design Documents:
    - [MVP List](https://github.com/Gregory-DelCarlo/UnUnTapped-FullStack-Project/wiki/MVP-List)
