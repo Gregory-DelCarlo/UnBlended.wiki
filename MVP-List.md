@@ -20,7 +20,7 @@
    - Drinks can be reviewed with 
       - Text, rating, flavor profile and photo
    - Users can check in as drinking a beverage at a location
-   - Users can cheers and comment on their friends reviews
+   - Users can cheers and comment on reviews
 
 ## 4. Homepage (02/15/21 2 days)
    - Homepage will have a search bar for drinks, and bars as well as a review feed
@@ -31,7 +31,7 @@
    - User profile displays total and unique check-ins
    - Profile has background, profile photo, and username displayed
    - Displays personal reviews and links to wish list, and events
-   - User's can friend other users, can add drinks to wish list, cheers and comment on friends reviews
+   - User's can friend other users, can add drinks to wish list, cheers and comment on reviews
 
 ## 7. Production ReadME (02/19/21 .5 days)
 
