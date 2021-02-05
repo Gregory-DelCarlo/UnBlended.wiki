@@ -21,10 +21,19 @@
 | `ABV`           | float         | not null              |
 | `proof`         | integer       | not null              |
 | `description`   | string        |                       |
-| `distillery`    | string        | not null              |
+| `distillery_id` | integer       | not null, foreign key |              |
 
 - Drinks will have many photos held by active storage
 - Drinks will have many reviews
+---
+`Distilleries`
+---
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `name`          | string        | not null              |
+
+- Distilleries will have many drinks
 ---
 `Reviews`
 ---
