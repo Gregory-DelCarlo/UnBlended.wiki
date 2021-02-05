@@ -82,16 +82,6 @@
 
 - Cheers act as likes to a comment so it will join a user to a review
 ---
-`Friendships`
----
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `user1_id`      | integer       | not null, foreign key |
-| `user2_id`      | integer       | not null, foreign key |
-
-- Users can friend other users so this table joins two users
----
 `Liked_Whiskeys`
 ---
 | **column name** | **data type** | **details**           |
