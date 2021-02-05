@@ -6,13 +6,15 @@
            id: 1,
            username: "Sample_user",
            password_digest: "AUHHF4623BB34738H",
-           location: "San Francisco"
+           location: "San Francisco",
+           user_image_url: "www.somecoolphoto.com"
         },
         2: {
            id: 2,
            username: "Better_user",
            password_digest: "IUGHH8498HIUH742",
-           location: "New York"
+           location: "New York",
+           user_image_url: "www.someotherphoto.com"
         }
    },
      whiskey: {
@@ -27,7 +29,8 @@
                          spicy characteristics. This is an incredible sipper straight or on the rocks or 
                          mixed in a Manhattan.",
            distillery: "Bulleit",
-           reviewIds: [1, 7, 4]
+           reviewIds: [1, 7, 4],
+           whiskey_photo_url: "www.whiskeyphoto.com"
         }
      },
      reviews: {
@@ -64,13 +67,6 @@
            reviewId: 7
         }
      },
-     friendships: {
-        1: {
-           id: 1,
-           user1_id: 1,
-           user2_id: 2
-        }
-     },
      likedWhiskeys: {
         1: {
            id: 1,
@@ -91,7 +87,7 @@
   },
   errors: {
      login: ["username/password combination is incorrect"],
-     signUp: ["username/password can't be blank"]
+     signUp: ["username/password can't be blank"],
      reviewForm: ["body can't be blank", "rating must be higher than 0.0", "please specify a pour"],
      commentForm: ["body can't be blank"],
      listForm: ["List name can't be blank"]
