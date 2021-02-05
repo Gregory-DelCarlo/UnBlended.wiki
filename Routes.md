@@ -80,4 +80,41 @@
   - destroy
       - DELETE “/api/lists/:id”
         - delete a list
-    
+
+---
+# Frontend Routes
+   ## Users
+   - UsersIndexContainer
+      - Used for rendering all users, in a container to map filtering functions to the presentational component
+   - UserShow
+      - Show a single user, backend logic returns correct user
+   - UserCreate
+      - Renders a form to create a new user
+   - UserEdit
+      - Edits and updates a user's information
+---
+   ## Whiskey
+   - WhiskeyIndexContainer
+      - Used for rendering all drinks, and is filtered by selectors in container
+   - WhiskeyShow
+      - Render's a single whiskey's information
+   - WhiskeyCreate
+      - renders a form to create a new whiskey
+   - WhiskeyEdit
+      - Edits and updates a whiskey's information
+---
+   ## Reviews
+   - ReviewsIndexContainer
+      - Container for filtering and then rendering reviews for a certain whiskey
+   - ReviewShow
+      - Shows a single reviews details and comments
+   - ReviewEdit
+      - Edits and updates a single review 
+---
+   ## Comments
+   - CommentsIndexContainer
+      - Works the same as ReviewsIndex but for comments
+   - CommentShow
+      - Shows a single comment
+   - CommentEdit
+      - Renders page to edit and update a comments information
