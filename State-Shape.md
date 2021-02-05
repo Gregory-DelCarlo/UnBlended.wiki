@@ -5,16 +5,16 @@
         1: {
            id: 1,
            username: "Sample_user",
-           password_digest: "AUHHF4623BB34738H",
+           passwordDigest: "AUHHF4623BB34738H",
            location: "San Francisco",
-           user_image_url: "www.somecoolphoto.com"
+           userImageUrl: "www.somecoolphoto.com"
         },
         2: {
            id: 2,
            username: "Better_user",
-           password_digest: "IUGHH8498HIUH742",
+           passwordDigest: "IUGHH8498HIUH742",
            location: "New York",
-           user_image_url: "www.someotherphoto.com"
+           userImageUrl: "www.someotherphoto.com"
         }
    },
      whiskey: {
@@ -30,7 +30,7 @@
                          mixed in a Manhattan.",
            distillery: "Bulleit",
            reviewIds: [1, 7, 4],
-           whiskey_photo_url: "www.whiskeyphoto.com"
+           whiskeyPhotoUrl: "www.whiskeyphoto.com"
         }
      },
      reviews: {
@@ -50,14 +50,14 @@
            id: 3,
            body: "Starting the search",
            reviewId: 7,
-           user_id: 1
+           userId: 1
         }
      },
      whiskeyLists: {
         2: {
            id: 2,
            name: "Favorite Whiskeys",
-           user_id: 1
+           userId: 1
         }
      },
      cheers: {
@@ -70,8 +70,8 @@
      likedWhiskeys: {
         1: {
            id: 1,
-           drink_id: 3,
-           list_id: 2
+           drinkId: 3,
+           listId: 2
         }
      }
   },
