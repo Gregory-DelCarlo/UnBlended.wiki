@@ -118,3 +118,11 @@
       - Shows a single comment
    - CommentEdit
       - Renders page to edit and update a comments information
+---
+   ## Whiskey List
+   - ListIndexContainer
+      - Shows all of a users list, filtered by selectors
+   - ListShow
+      - Shows a single list and its drinks
+   - ListCreate
+      - Create a new list    
