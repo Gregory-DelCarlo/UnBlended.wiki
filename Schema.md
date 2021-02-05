@@ -2,26 +2,26 @@
 
 `Users` 
 ---
-| **column name**   | **data type** | **details**           |
-|-------------------|---------------|-----------------------|
-| `id`              | integer       | not null, primary key |
-| `username`        | string        | not null, unique      |
-| `password_digest` | string        | not null              |
-| `location`        | string        |                       |
+| **column name**   | **data type** | **details**               |
+|-------------------|---------------|---------------------------|
+| `id`              | integer       | not null, primary key     |
+| `username`        | string        | not null, unique, indexed |
+| `password_digest` | string        | not null, indexed         |
+| `location`        | string        |                           |
 
 - User's will also have a photo held by active storage
 ---
 `Whiskey`
 ---
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `name`          | string        | not null, unique      |
-| `type`          | string        | not null              |
-| `ABV`           | float         | not null              |
-| `proof`         | integer       | not null              |
-| `description`   | string        |                       |
-| `distillery_id` | integer       | not null, foreign key |              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `name`          | string        | not null, unique, indexed      |
+| `type`          | string        | not null                       |
+| `ABV`           | float         | not null                       |
+| `proof`         | integer       | not null                       |
+| `description`   | string        |                                |
+| `distillery_id` | integer       | not null, foreign key, indexed |              
 
 - Drinks will have many photos held by active storage
 - Drinks will have many reviews
@@ -37,15 +37,15 @@
 ---
 `Reviews`
 ---
-| **column name** | **data type** | **details**                  |
-|-----------------|---------------|------------------------------|
-| `id`            | integer       | not null, primary key        |
-| `rating`        | float         | not null                     |
-| `body`          | text          | not null                     |
-| `pour`          | string        | not null, only certain types |
-| `location`      | string        |                              |
-| `whiskey_id`    | integer       | not null, foreign key        |
-| `user_id`       | integer       | not null, foreign key        |
+| **column name** | **data type** | **details**                           |
+|-----------------|---------------|---------------------------------------|
+| `id`            | integer       | not null, primary key, indexed        |
+| `rating`        | float         | not null                              |
+| `body`          | text          | not null                              |
+| `pour`          | string        | not null, only certain types          |
+| `location`      | string        |                                       |
+| `whiskey_id`    | integer       | not null, foreign key                 |
+| `user_id`       | integer       | not null, foreign key                 |
 
 - Reviews will have many comments and cheers
 ---
