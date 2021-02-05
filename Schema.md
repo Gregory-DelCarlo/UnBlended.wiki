@@ -9,7 +9,7 @@
 | `password_digest` | string        | not null, indexed         |
 | `location`        | string        |                           |
 
-- User's will also have a photo held by active storage
+- `Users` will also have a photo held by active storage
 ---
 `Whiskey`
 ---
@@ -23,8 +23,8 @@
 | `description`   | string        |                                |
 | `distillery_id` | integer       | not null, foreign key, indexed |              
 
-- Drinks will have many photos held by active storage
-- Drinks will have many reviews
+- `Drinks` will have many photos held by active storage
+- `Drinks` will have many `Reviews`
 ---
 `Distilleries`
 ---
@@ -33,7 +33,7 @@
 | `id`            | integer       | not null, primary key |
 | `name`          | string        | not null              |
 
-- Distilleries will have many drinks
+- `Distilleries` will have many `Drinks`
 ---
 `Reviews`
 ---
@@ -47,7 +47,7 @@
 | `whiskey_id`    | integer       | not null, foreign key                 |
 | `user_id`       | integer       | not null, foreign key                 |
 
-- Reviews will have many comments and cheers
+- `Reviews` will have many `Comments` and `Cheers`
 ---
 `Comments`
 ---
@@ -80,7 +80,7 @@
 | `user_id`       | integer       | not null, foreign key |
 | `review_id`     | integer       | not null, foreign key |
 
-- Cheers act as likes to a comment so it will join a user to a review
+- `Cheers` act as likes to a comment so it will join a user to a review
 ---
 `Liked_Whiskeys`
 ---
