@@ -84,45 +84,45 @@
 ---
 # Frontend Routes
    ## Users
-   - UsersIndexContainer
+   - `UsersIndexContainer`
       - Used for rendering all users, in a container to map filtering functions to the presentational component
-   - UserShow
+   - `UserShow`
       - Show a single user, backend logic returns correct user
-   - UserCreate
+   - `UserCreate`
       - Renders a form to create a new user
-   - UserEdit
+   - `UserEdit`
       - Edits and updates a user's information
 ---
    ## Whiskey
-   - WhiskeyIndexContainer
+   - `WhiskeyIndexContainer`
       - Used for rendering all drinks, and is filtered by selectors in container
-   - WhiskeyShow
+   - `WhiskeyShow`
       - Render's a single whiskey's information
-   - WhiskeyCreate
+   - `WhiskeyCreate`
       - renders a form to create a new whiskey
-   - WhiskeyEdit
+   - `WhiskeyEdit`
       - Edits and updates a whiskey's information
 ---
    ## Reviews
-   - ReviewsIndexContainer
+   - `ReviewsIndexContainer`
       - Container for filtering and then rendering reviews for a certain whiskey
-   - ReviewShow
+   - `ReviewShow`
       - Shows a single reviews details and comments
-   - ReviewEdit
+   - `ReviewEdit`
       - Edits and updates a single review 
 ---
    ## Comments
-   - CommentsIndexContainer
+   - `CommentsIndexContainer`
       - Works the same as ReviewsIndex but for comments
-   - CommentShow
+   - `CommentShow`
       - Shows a single comment
-   - CommentEdit
+   - `CommentEdit`
       - Renders page to edit and update a comments information
 ---
    ## Whiskey List
-   - ListIndexContainer
+   - `ListIndexContainer`
       - Shows all of a users list, filtered by selectors
-   - ListShow
+   - `ListShow`
       - Shows a single list and its drinks
-   - ListCreate
+   - `ListCreate`
       - Create a new list    
