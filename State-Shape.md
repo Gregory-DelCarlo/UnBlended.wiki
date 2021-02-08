@@ -28,16 +28,39 @@
                          Mid-palate the rye becomes buttery smooth and well rounded between the sweet and 
                          spicy characteristics. This is an incredible sipper straight or on the rocks or 
                          mixed in a Manhattan.",
-           distillery: "Bulleit",
+           distilleryId: 1,
            reviewIds: [1, 7, 4],
            whiskeyPhotoUrl: "www.whiskeyphoto.com"
+        },
+        7: {
+           id: 7,
+           name: "Bulleit Bourbon",
+           type: "Bourbon",
+           ABV: 45,
+           proof: 90,
+           description: "Bulleit Bourbon is a brand of Kentucky straight bourbon whiskey produced at the 
+                         Bulleit Distillery in Lebanon, Kentucky and the Bulleit Distillery in Shelbyville, 
+                         Kentucky, for the Diageo beverage conglomerate. It is characterized by a high rye 
+                         content for a bourbon (at approximately 28% of the mash bill) and being aged at 
+                         least six years. It is bottled at 45% abv (90 proof) for the US, Canadian, British, 
+                         Dutch and Mexican markets. For Australian and Danish markets, it is bottled at 40% 
+                         abv. It is also sold in Germany, Norway and Sweden.",
+           distilleryId: 1,
+           reviewIds: [2, 9, 11],
+           whiskeyPhotoUrl: "www.whiskeyphoto2.com"
         }
      },
      distilleries {
           1: {
              id: 1,
              name: “Bulleit”,
-             lat: “
+             lat: 38.22287736469198 ,
+             long: -85.13708646532419,
+             description: "Built in 2017 and open to visitors in 2019, Bulleit Distilling Co. leads the 
+                           industry with its state-of-the-art technology and offers a portfolio distilled 
+                           and aged in the Bulleit family tradition, using a distinctive high rye recipe,
+                           which gives them a bold, spicy taste.",
+             whiskeyIds: [3, 7]
           }
      }
      reviews: {
