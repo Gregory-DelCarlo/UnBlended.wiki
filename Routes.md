@@ -84,10 +84,10 @@
   ## Session
   - create
       - POST "/api/session"
-      - create new session
+         - create new session
   - destroy
       - DELETE "/api/session"
-      - destroy current session
+         - destroy current session
 
 ---
 # Frontend Routes
