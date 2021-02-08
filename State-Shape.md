@@ -33,6 +33,13 @@
            whiskeyPhotoUrl: "www.whiskeyphoto.com"
         }
      },
+     distilleries {
+          1: {
+             id: 1,
+             name: “Bulleit”,
+             lat: “
+          }
+     }
      reviews: {
           7: {
              id: 7,
@@ -77,13 +84,10 @@
   },
   ui: {
      loading: true/false,
-     modal: true/false,
-     drinksFiltered: true/false,
-     reviewsFiltered: true/false
+     modal: true/false
   },
   session: {
-     currentUser: 1,
-     sessionToken: "ABFUH84EHFIH324"
+     currentUser: 1
   },
   errors: {
      login: ["username/password combination is incorrect"],
