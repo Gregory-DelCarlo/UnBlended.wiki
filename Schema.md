@@ -32,6 +32,9 @@
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `name`          | string        | not null              |
+| `lat`           | float         | not null, unique      |
+| `long`          | float         | not null, unique      |
+| `description`   | text          |                       |
 
 - `Distilleries` will have many `Drinks`
 ---
