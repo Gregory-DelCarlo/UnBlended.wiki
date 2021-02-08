@@ -80,6 +80,14 @@
   - destroy
       - DELETE “/api/lists/:id”
         - delete a list
+---
+  ## Session
+  - create
+      - POST "/api/session"
+      - create new session
+  - destroy
+      - DELETE "/api/session"
+      - destroy current session
 
 ---
 # Frontend Routes
@@ -125,4 +133,10 @@
    - `ListShow`
       - Shows a single list and its drinks
    - `ListCreate`
-      - Create a new list    
+      - Create a new list
+---
+   ## Session
+   - `SignupContainer`
+      - Form for a user to Signup
+   - `LoginContainer`
+      - Form for a user to Login
