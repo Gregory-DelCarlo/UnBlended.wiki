@@ -69,7 +69,7 @@
              rating: 6.7,
              body: "Pretty sure I found god at the bottom"
              pour: "on the rocks",
-             location: "The Deep End"
+             location: "The Deep End",
              whiskeyId: 3,
              userId: 1,
              commentIds: [1, 3, 5],
