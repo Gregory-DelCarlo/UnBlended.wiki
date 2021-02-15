@@ -20,7 +20,7 @@
 | `type`          | string        | not null                       |
 | `ABV`           | float         | not null                       |
 | `proof`         | integer       | not null                       |
-| `description`   | string        |                                |
+| `description`   | text          |                                |
 | `distillery_id` | integer       | not null, foreign key, indexed |              
 
 - `Drinks` will have many photos held by active storage
